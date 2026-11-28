@@ -1,0 +1,15 @@
+LUZ DE ESTUDO | Projeto para Wokwi e Arduino IDE
+
+No navegador, abra https://wokwi.com/projects/new/esp32.
+Copie LuzDeEstudo.ino para a aba sketch.ino do projeto e substitua o conteúdo
+de diagram.json pelo arquivo deste pacote. O diagrama aparece no editor.
+O firmware usa WiFi.h e WebServer.h, incluídos no core Arduino-ESP32.
+Para usar a IDE Arduino, abra a pasta LuzDeEstudo e selecione ESP32 Dev Module.
+
+O projeto começa em Pronto. Gire o potenciômetro (1 a 9 minutos) e pressione
+o botão. Ajuste a luminosidade do LDR durante a sessão. Pressionar novamente
+cancela. Ao terminar, o display mostra 0 e o buzzer emite um bip.
+O monitor serial usa 115200 baud e informa a sessão, o LDR, a luz e o IP.
+Acesso web no Wokwi requer o Private IoT Gateway, encaminhando 9080 para 80.
+Na rede física, configure REDE e SENHA e acesse o IP indicado pelo monitor.
+O programa não requer internet para manter o temporizador local.

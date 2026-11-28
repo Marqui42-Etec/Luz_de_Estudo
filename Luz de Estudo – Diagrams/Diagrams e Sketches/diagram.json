@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "author": "Matheus Alves de Souza Marqui",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard-half",
+      "id": "bb1",
+      "top": 687.3,
+      "left": 70.5,
+      "rotate": 90,
+      "attrs": {}
+    },
+    { "type": "board-esp32-devkit-c-v4", "id": "esp1", "top": 672, "left": -4.76, "attrs": {} },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": 617.6,
+      "left": -239.2,
+      "attrs": {}
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 593.9, "left": -336.2, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "bot1",
+      "top": 927.8,
+      "left": -163.2,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "som1",
+      "top": 808.8,
+      "left": -113.4,
+      "attrs": { "volume": "0.1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "luz1",
+      "top": 783.6,
+      "left": -313,
+      "attrs": { "color": "white" }
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb1",
+      "top": 714.4,
+      "left": -162.1,
+      "attrs": { "common": "cathode" }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "disp1",
+      "top": 744.18,
+      "left": 456.28,
+      "attrs": { "common": "cathode" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r12",
+      "top": 819.95,
+      "left": -278.4,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r13",
+      "top": 867.95,
+      "left": 220.8,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r14",
+      "top": 800.75,
+      "left": 220.8,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r15",
+      "top": 791.15,
+      "left": 220.8,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r16",
+      "top": 771.95,
+      "left": 220.8,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r17",
+      "top": 762.35,
+      "left": 220.8,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r18",
+      "top": 743.15,
+      "left": 220.8,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r19",
+      "top": 714.35,
+      "left": 220.8,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 752.75,
+      "left": -86.4,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 762.35,
+      "left": -86.4,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 771.95,
+      "left": -86.4,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "bot1:1.l", "esp1:27", "green", [ "h-19.2", "v-144", "h182.25" ] ],
+    [ "ldr1:VCC", "bb1:bp.2", "red", [ "h230.4", "v36.8" ] ],
+    [ "esp1:3V3", "bb1:bp.1", "red", [ "h0.15", "v-48", "h152.7" ] ],
+    [ "ldr1:GND", "bb1:bn.1", "black", [ "h0" ] ],
+    [ "ldr1:AO", "esp1:34", "green", [ "h57.6", "v76.1" ] ],
+    [ "pot1:GND", "bb1:tn.1", "black", [ "v19.2", "h-48", "v-105.6", "h672", "v84.8" ] ],
+    [ "pot1:VCC", "bb1:bp.3", "red", [ "v19.2", "h37.6", "v-96", "h422.4", "v94.4" ] ],
+    [ "pot1:SIG", "esp1:35", "green", [ "v28.8", "h278", "v57.6" ] ],
+    [ "som1:2", "esp1:14", "green", [ "v9.6", "h47.6", "v-96" ] ],
+    [ "som1:1", "esp1:GND.1", "black", [ "v19.2", "h67.2", "v-86.4" ] ],
+    [ "bb1:bn.25", "bb1:tn.25", "black", [ "h-17.9", "v49.6", "h191.9" ] ],
+    [ "luz1:A", "r12:1", "white", [ "v0" ] ],
+    [ "r12:2", "esp1:26", "green", [ "v0", "h27.6", "v-38.4" ] ],
+    [ "rgb1:COM", "bb1:bn.24", "black", [ "v9.2", "h-172.7", "v220.8", "h432", "v-78.4" ] ],
+    [ "luz1:C", "bb1:bn.23", "black", [ "v163.2", "h403.6", "v-78.4" ] ],
+    [ "bot1:2.l", "bb1:bn.22", "black", [ "h-19.2", "v19.4", "h278.4", "v-78.4" ] ],
+    [ "esp1:13", "bb1:24b.j", "violet", [ "h-9.45", "v57.6", "h134.4", "v-19.2" ] ],
+    [ "bb1:24t.a", "disp1:A", "violet", [ "h230.4", "v-144", "h-28.8" ] ],
+    [ "esp1:16", "bb1:17b.j", "blue", [ "h0" ] ],
+    [ "bb1:17t.a", "disp1:B", "blue", [ "h57.6", "v57.6", "h163.2", "v-124.8", "h-9.6" ] ],
+    [ "esp1:17", "bb1:16b.j", "green", [ "h0" ] ],
+    [ "esp1:18", "bb1:14b.j", "gold", [ "h0" ] ],
+    [ "bb1:14t.a", "disp1:D", "gold", [ "h86.4", "v57.6", "h96" ] ],
+    [ "esp1:19", "bb1:13b.j", "orange", [ "h0" ] ],
+    [ "bb1:13t.a", "disp1:E", "orange", [ "h96", "v57.6", "h76.8" ] ],
+    [ "esp1:21", "bb1:11b.j", "red", [ "h0" ] ],
+    [ "esp1:22", "bb1:8b.j", "#8f4814", [ "h0" ] ],
+    [ "bb1:11t.a", "disp1:G", "red", [ "h86.4", "v-19.2", "h86.4" ] ],
+    [ "bb1:8t.a", "disp1:F", "#8f4814", [ "h0" ] ],
+    [ "esp1:GND.2", "bb1:bn.5", "black", [ "v0" ] ],
+    [ "r13:1", "bb1:24b.f", "", [ "$bb" ] ],
+    [ "r13:2", "bb1:24t.b", "", [ "$bb" ] ],
+    [ "r14:1", "bb1:17b.f", "", [ "$bb" ] ],
+    [ "r14:2", "bb1:17t.b", "", [ "$bb" ] ],
+    [ "r15:1", "bb1:16b.f", "", [ "$bb" ] ],
+    [ "r15:2", "bb1:16t.b", "", [ "$bb" ] ],
+    [ "r16:1", "bb1:14b.f", "", [ "$bb" ] ],
+    [ "r16:2", "bb1:14t.b", "", [ "$bb" ] ],
+    [ "r17:1", "bb1:13b.f", "", [ "$bb" ] ],
+    [ "r17:2", "bb1:13t.b", "", [ "$bb" ] ],
+    [ "r18:1", "bb1:11b.f", "", [ "$bb" ] ],
+    [ "r18:2", "bb1:11t.b", "", [ "$bb" ] ],
+    [ "r19:1", "bb1:8b.f", "", [ "$bb" ] ],
+    [ "r19:2", "bb1:8t.b", "", [ "$bb" ] ],
+    [ "r3:2", "esp1:25", "green", [ "v0" ] ],
+    [ "r3:1", "rgb1:G", "green", [ "h-19.2", "h-30.1" ] ],
+    [ "rgb1:B", "r2:1", "blue", [ "v0" ] ],
+    [ "r2:2", "esp1:33", "blue", [ "v0" ] ],
+    [ "esp1:32", "r1:2", "red", [ "h0" ] ],
+    [ "r1:1", "rgb1:R", "red", [ "v-48", "h-76.8", "v48" ] ],
+    [ "bb1:16t.a", "disp1:C", "green", [ "h67.2", "v57.6", "h134.4" ] ],
+    [ "bb1:tn.12", "disp1:COM.1", "black", [ "h48.1", "v59.2", "h115.2" ] ]
+  ],
+  "dependencies": {}
+}
