@@ -9,6 +9,7 @@ Repositório para nosso projeto Luz de Estudo
 &#x09;	 Nicolas V Sanches.
 
 &#x09;	 Vinicius G M Maciel<i>
+  </pre>
 
 &#x09;	 
 
