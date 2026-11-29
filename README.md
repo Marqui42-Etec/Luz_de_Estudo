@@ -4,12 +4,8 @@ Repositório para nosso projeto Luz de Estudo
 
 
 
-<pre> Alunos: <i>Matheus A S Marqui
+Alunos:<pre><i>Matheus Alves de Souza Marqui 1 DS PI
+    Nicolas Vicente Sanches 1 DS PI
+    Vinicius Gabriel Marcelino Maciel 1 DS PI <i></pre>
 
-&#x09;	 Nicolas V Sanches.
-
-&#x09;	 Vinicius G M Maciel<i>
-  </pre>
-
-&#x09;	 
 
